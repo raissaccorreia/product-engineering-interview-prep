@@ -1,0 +1,49 @@
+:root {
+  font-family: system-ui, sans-serif;
+  background: #111525;
+  color: #f6f0e8;
+  color-scheme: dark;
+}
+
+main {
+  width: min(100% - 2rem, 36rem);
+  margin: 4rem auto;
+}
+
+h1 {
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  line-height: 1.05;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+button {
+  width: 100%;
+  padding: 1rem;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: #20273c;
+  border: 1px solid #4b546d;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2e3753;
+}
+
+button:focus-visible {
+  outline: 2px solid #f3cc82;
+  outline-offset: 3px;
+}
+
+.selection {
+  min-height: 1.5em;
+  color: #f3cc82;
+}
