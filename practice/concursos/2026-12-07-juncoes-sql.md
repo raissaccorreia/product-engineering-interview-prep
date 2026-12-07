@@ -54,4 +54,44 @@ Monte os pares pelo `ON`, acrescente as linhas sem par preservadas pelo tipo de 
 
 **Enunciado.** A tabela `revisao` tem R1 e R2 para o processo 7. A tabela `anexo` tem A1, A2 e A3 para esse mesmo processo. As tabelas são ligadas com `INNER JOIN anexo a ON a.processo_id = r.processo_id` e a consulta seleciona `r.id, a.id`. Quantas linhas a consulta retorna? Quais anexos aparecem ao lado de R1?
 
-**Situação.** Aguardando tentativa.
+**Tentativa.** O `INNER JOIN` mantém os pares válidos. A tentativa considerou que cada anexo precisaria pertencer diretamente a uma revisão, e que uma revisão sem anexo ficaria fora.
+
+**Correção.** O `ON` relaciona as linhas pelo processo, então cada revisão do processo 7 combina com cada um dos três anexos. São seis pares. Ao lado de R1 aparecem A1, A2 e A3. Uma revisão só fica fora se nenhuma linha da tabela de anexos satisfizer o `ON`.
+
+### 2. Junção pelo vínculo com a revisão
+
+**Enunciado.** As revisões são R1 e R2, ambas do processo 7. Os anexos A1 e A2 referenciam R1 em `revisao_id`. A3 pertence ao processo 7 e tem `revisao_id = NULL`. A consulta seleciona `r.id, a.id` de `revisao r LEFT JOIN anexo a ON a.revisao_id = r.id`. Quais pares aparecem?
+
+**Tentativa.** O `LEFT JOIN` preserva todas as revisões e descarta A3, que está sem vínculo. A lista final proposta foi `(R1, A1)` e `(R1, A2)`.
+
+**Correção.** A lista final precisa incluir a revisão R2, como indicava o raciocínio inicial. São três pares: `(R1, A1)`, `(R1, A2)` e `(R2, NULL)`.
+
+### 3. Troca do lado preservado
+
+**Enunciado.** Reutilizar os dados da questão 2 e substituir o `LEFT JOIN` por `RIGHT JOIN`, mantendo a ordem das tabelas, o `ON` e o `SELECT`. Quais pares `(revisao, anexo)` aparecem?
+
+**Tentativa.** Três linhas, com A1 e A2 associados a R1 e A3 associado a `NULL`.
+
+**Correção.** Os três pares estão certos. A3 permanece porque `anexo` é o lado direito. R2 fica fora porque está à esquerda e nenhum anexo satisfaz o `ON` para ela.
+
+### 4. Filtro no `ON` de um `FULL OUTER JOIN`
+
+**Enunciado.** Com os dados da questão 2, usar `FULL OUTER JOIN` e a condição `ON a.revisao_id = r.id AND a.id <> 'A2'`. Quais pares `(revisao, anexo)` aparecem?
+
+**Tentativa.** Incluir R1 com A1, R2 sem par e A3 sem par. A lista repetiu o par de A1 com a ordem invertida e excluiu A2.
+
+**Correção.** O resultado é `(R1, A1)`, `(R2, NULL)`, `(NULL, A2)` e `(NULL, A3)`. O `ON` impede o par com A2. Como o `FULL OUTER JOIN` preserva linhas sem par dos dois lados, A2 ainda aparece. Cada par válido gera uma linha com a ordem de colunas definida no `SELECT`.
+
+### 5. O mesmo filtro no `WHERE`
+
+**Enunciado.** Com os mesmos dados, usar `FULL OUTER JOIN anexo a ON a.revisao_id = r.id` e aplicar `WHERE a.id <> 'A2'`. Quais pares `(revisao, anexo)` aparecem?
+
+**Tentativa.** Reaproveitar a resposta anterior, excluindo A2. O raciocínio identificou que o `WHERE` filtra depois da junção e, nesse caso, A2 não é preservado.
+
+**Correção.** Antes do filtro, a junção produz `(R1, A1)`, `(R1, A2)`, `(R2, NULL)` e `(NULL, A3)`. O `WHERE` remove `(R1, A2)` porque a comparação é falsa. Também remove `(R2, NULL)` porque `NULL <> 'A2'` resulta em desconhecido (*unknown*). Ficam `(R1, A1)` e `(NULL, A3)`. A3 passa porque o valor testado é `a.id = 'A3'`. Nessa linha, o `NULL` está em `r.id`.
+
+### Para revisar
+
+- Ligue as linhas pelas colunas que aparecem no `ON`. Duas revisões e três anexos ligados só pelo mesmo processo produzem seis pares.
+- Em uma junção externa (*outer join*), escreva as linhas sem par com `NULL` no lado que faltou. Depois aplique o `WHERE` à tabela resultante.
+- Para conferir um filtro, identifique a coluna exata. A comparação com `NULL` usando `=` ou `<>` é desconhecida. Use `IS NULL` para testar se o valor está ausente.
