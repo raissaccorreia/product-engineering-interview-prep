@@ -35,7 +35,9 @@ Raissa relatou cerca de uma hora de SQL, além da conversa sobre o plano. Não h
 - Acertou `GROUP BY`, `HAVING` e filtro por status. Aprendeu a observar a coluna selecionada na subconsulta e explicou que `IN` testa presença sem multiplicar as linhas externas por valores duplicados. Comparou o comportamento com o `INNER JOIN` e `SELECT DISTINCT`.
 - Escolheu `LEFT JOIN`, filtro no `ON` e `COUNT(c.id)` para listar unidades com zero chamados abertos.
 
-## Ponto de retomada
+## Ponto de retomada anterior
+
+A questão abaixo foi respondida na continuação registrada mais adiante.
 
 A pergunta de `NOT IN` ficou sem resposta. Há três unidades: Centro (1), Norte (2) e Sul (3). Centro e Norte têm chamados abertos. Sul não tem chamados. Todos os valores de `chamado.unidade_id` são preenchidos.
 
@@ -50,6 +52,16 @@ WHERE id NOT IN (
 ```
 
 Perguntar qual nome aparece e aguardar a tentativa. Em seguida praticar uma variação com `NULL` em `unidade_id`, explicando a lógica depois da resposta. Intercalar com uma primeira questão de APIs e arquitetura para diagnosticar o próximo bloco.
+
+## Continuação da sessão · SQL e APIs
+
+A questão de `NOT IN` foi retomada. Raissa identificou Sul quando a subconsulta retorna 1 e 2. Com um `NULL` adicional, inicialmente concluiu que Sul permaneceria. Após discutir a comparação desconhecida, propôs `unidade_id IS NOT NULL` na subconsulta.
+
+Em APIs, explicou que uma segunda exclusão do mesmo recurso não muda o estado final e identificou corretamente a criação duplicada em um `POST` sem proteção de repetição. Entendeu o uso de duas chaves para duas operações e a reutilização da chave da operação repetida. Discutimos a distinção entre o aplicativo cliente e a pessoa usuária, e sua proposta de fila e recuperação automática.
+
+Identificou `Content-Type: application/json`, `404` para recurso ausente, `500` para falha interna entre as alternativas, `400` para JSON inválido e `PATCH` para alteração parcial no exemplo. Na questão de `GET`, escolheu inicialmente a alternativa A por interpretar “chamado” como chamada à API; depois esclarecemos que era um registro de atendimento, e ela identificou B. Em `PUT`, reconheceu corretamente o estado idempotente e inicialmente sugeriu `400` para a repetição; esclarecemos que uma resposta de sucesso é possível. Também discutimos que `204` indica sucesso sem corpo e que `200` pode trazer representação.
+
+Raissa considerou as questões de API fáceis e pediu **exercícios mais difíceis na próxima sessão**. Começar com um cenário inédito sobre concorrência e retentativas de POST com chave de idempotência, sem pressupor que o cliente saiba o resultado após perder a resposta. Investigar como o servidor identifica uma mesma operação, o que acontece com requisições simultâneas, como uma operação diferente é distinguida e como o resultado é recuperado. Formular uma pergunta por vez, aguardar a tentativa e calibrar a dificuldade pela resposta. Retomar SQL em outro bloco e manter o plano misto.
 
 ## Fontes
 
