@@ -4,7 +4,7 @@ Preparação para TRF3 Analista de Sistemas e IPREJUN Informática. Datas e even
 
 ## Prática observada
 
-Na conversa disponível, foram respondidos 14 enunciados sobre HTTP e APIs em 14/12 e 12 perguntas sobre concorrência e idempotência em 17/12. A numeração conta acompanhamentos como perguntas, não como questões independentes de prova. Também houve dois exercícios introdutórios de BPMN em 20/11. A pergunta sobre transactional outbox ao final de 17/12 segue sem resposta.
+Na conversa disponível, foram respondidos 14 enunciados sobre HTTP e APIs em 14/12 e 12 perguntas sobre concorrência e idempotência em 17/12. A numeração conta acompanhamentos como perguntas, não como questões independentes de prova. Também houve dois exercícios introdutórios de BPMN em 20/11. A pergunta sobre transactional outbox foi retomada na continuação abaixo.
 
 ### Avanços
 
@@ -23,9 +23,24 @@ Na conversa disponível, foram respondidos 14 enunciados sobre HTTP e APIs em 14
 - Transactional outbox é aprofundamento de arquitetura ligado a integração e consistência. O edital do TRF3 menciona APIs RESTful e transações ACID, mas não lista explicitamente esse padrão. Dosar o tempo pelo programa da prova.
 - Complementar o diagnóstico do TRF3 com requisitos, BPMN, SOLID, arquitetura, padrões, métodos ágeis, governança, testes, CI/CD, segurança e normas. Para IPREJUN, incluir Windows/Linux, redes, serviços, segurança, virtualização e suporte, além de gerais.
 
-## Retomada
+## Continuação · requisitos e SOLID
 
-Pergunta pendente, ainda sem tentativa de Raissa: na mesma transação, a API cria um chamado e grava uma tarefa para enviar confirmação; outro processo envia o e-mail e depois marca a tarefa concluída. O que a primeira transação garante e a queda após o aceite do provedor, antes da marcação de conclusão, ainda permite repetição? Aguardar a tentativa antes da explicação.
+Na retomada do transactional outbox, Raissa reconheceu que a transação não garante o envio e que a tarefa pode ser repetida após uma queda. A correção esclareceu que a gravação do chamado e da tarefa na mesma transação é atômica. Ela sugeriu chaves de idempotência e histórico de status para evitar repetição de e-mail. Discutimos que o estado local ainda pode estar pendente após o provedor aceitar o pedido.
+
+Em requisitos, distinguiu funcional e não funcional, propôs critérios objetivos para acessibilidade e usabilidade, descreveu testes de componentes e end-to-end com teclado, e separou o envio de uma notificação do prazo de dois minutos.
+
+Em SOLID:
+
+- Reconheceu o problema de responsabilidades distintas em uma classe que valida chamados, envia e-mail e gera PDF. Inicialmente associou ao I e ao conceito de adapter. A correção apresentou S para responsabilidade única, I para segregação de interfaces e D para inversão de dependência.
+- Na interface com métodos de PDF, e-mail e impressão, escolheu D. Discutimos I como o princípio mais direto quando o consumidor depende de métodos que não usa.
+- Na mudança de uma dependência concreta para uma interface, escolheu O. Discutimos D para a direção da dependência e O para a extensão de comportamento.
+- Identificou a letra S no cenário da classe com validação e PDF, mas chamou o princípio de segregação. A correção distinguiu S de responsabilidade única e I de segregação de interfaces.
+- Identificou L em uma implementação de envio que informa sucesso mesmo após rejeição pelo provedor. Explicou a importância de preservar as expectativas do contrato.
+- Pediu os cinco princípios em resumo. A pergunta seguinte sobre uma nova implementação de notificações por SMS, com o componente consumidor sem alterações, ficou sem resposta.
+
+## Próxima sessão
+
+Raissa pediu treino de SOLID com **várias perguntas curtas e rápidas**, misturando os princípios, **uma por vez**. Não antecipar a letra ou o nome do princípio no enunciado. Aguardar a tentativa, corrigir com uma explicação curta e repetir as distinções que gerarem dúvida. A questão de SMS acima pode ser retomada sem indicar a letra. Intercalar outros temas do edital conforme o plano de concurso.
 
 ## Fontes
 
