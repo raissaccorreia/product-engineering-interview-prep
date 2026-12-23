@@ -44,3 +44,27 @@ Após cada sessão preencher data, minutos reais, assuntos, questões respondida
 Fazer diagnóstico inicial misto com questões objetivas inéditas sobre os blocos gerais e específicos. Registrar resultado por área e a correção. Agendar um estudo de caso e um simulado completos conforme disponibilidade; sem reservar tempo adicional, substituir sessões normais por blocos do simulado.
 
 Fontes: [Editais e retificações do TRF3](https://www.trf3.jus.br/sege/concurso-servidores/2026/editais), [edital de abertura, Anexo VI](https://www.trf3.jus.br/documentos/sege/RING_-_Concursos/2026/Editais/Edital_01_2026_completo.pdf), [análise das provas anteriores](./cobertura-trf3.md).
+
+## Sessão de 22/12/2026
+
+Tempo efetivo não informado. Na conversa, houve 6 acertos de primeira escolha em 6 questões elegíveis de SOLID e 7 em 7 de testes de software. Total: 13/13 = 100% na amostra de exercícios guiados do chat, sem tempo registrado e com consulta não informada. Uma questão de SOLID sobre dependência foi descartada devido à ambiguidade apontada; não entra na contagem. A pergunta final sobre conexões A e B ficou sem resposta. Os resultados não são nota de prova nem evidência de domínio integral.
+
+No critério amplo da linha de base, os testes iniciam o bloco DevOps, DevSecOps e testes: 3/10 blocos iniciados = 30%, contra 2/10 = 20% em 18/12, aumento de 10 pontos percentuais. O bloco foi iniciado apenas pelo subtópico testes. Continuam 0/10 blocos validados pelo critério de cobertura integral e diagnóstico sem consulta; isso não é nota pessoal. A ementa detalhada ainda não foi medida item por item. O percentual 13/13 desta sessão não é comparável diretamente aos 2/3 da amostra SOLID anterior.
+
+Em 23/12 a 30/01, incluindo as duas datas, restam 39 dias corridos. À referência de 1h30 diária, isso representa até 58h30 futuras. Não é possível calcular horas efetivamente estudadas ou subtraí-las da meta sem duração informada. Outros estudos fora deste acompanhamento não estão contabilizados.
+
+Próxima sessão: começar pela questão ainda não respondida sobre rollback em uma conexão e commit em outra, sem revelar a resposta. Raissa pediu alternativas plausíveis e dificuldade de concurso concorrido. Retomar I versus D em revisões curtas e intercalar infraestrutura do IPREJUN, gerais e estudo de caso. O painel do Vault não estava acessível durante a sessão.
+
+## Sessão de 23/12/2026
+
+Tempo relatado por Raissa: 1 hora. Prática em testes de integração, isolamento por conexões e schemas, pools, mocks, falhas de envio e paginação por offset e cursor.
+
+Na conversa, foram 8 acertos de primeira resposta em 11 questões elegíveis (72,7%). Houve três respostas iniciais incorretas: isolamento com chave primária compartilhada, offset após inclusão e cursor após inclusão. Uma questão sobre o cursor foi descartada por enunciado insuficiente, e a questão final sobre cursor composto ficou sem resposta. A amostra é guiada, inclui correções ao longo da sessão e consulta não informada; não é nota de prova ou medida de domínio.
+
+Avanços: identificou que o rollback de uma conexão não reverte o commit de outra, reconheceu verificações de idempotência e recuperação da outbox, e comparou cursor e offset após exemplos. Revisar composição do cursor quando há empate de data e interpretação das condições SQL.
+
+Cobertura ampla iniciada permanece 3/10 (30%), sem variação em pontos percentuais sobre 22/12. Blocos integralmente validados continuam 0/10; cobertura detalhada da ementa ainda não medida. O percentual de acerto desta sessão não é comparável diretamente ao anterior, pois os tópicos e as condições foram diferentes.
+
+Da referência anterior de 58h30 para 23/12 a 30/01, há 1h relatada nesta sessão e faltam 57h30 para atingir o total planejado, sem contabilizar sessões fora deste acompanhamento. Restam 38 dias de 24/12 a 30/01, com potencial de 57h a 1h30 por dia.
+
+Próxima sessão: questão já apresentada e ainda sem resposta sobre cursor composto por data e ID em ordem decrescente. Manter os dados completos, aguardar tentativa e corrigir. Intercalar infraestrutura IPREJUN, conhecimentos gerais e estudo de caso TRF3. A meta de 1h30 de hoje foi planejada; não atribuir tempo aos blocos que não foram realizados.
