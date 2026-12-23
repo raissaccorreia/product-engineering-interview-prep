@@ -68,3 +68,11 @@ Cobertura ampla iniciada permanece 3/10 (30%), sem variação em pontos percentu
 Da referência anterior de 58h30 para 23/12 a 30/01, há 1h relatada nesta sessão e faltam 57h30 para atingir o total planejado, sem contabilizar sessões fora deste acompanhamento. Restam 38 dias de 24/12 a 30/01, com potencial de 57h a 1h30 por dia.
 
 Próxima sessão: questão já apresentada e ainda sem resposta sobre cursor composto por data e ID em ordem decrescente. Manter os dados completos, aguardar tentativa e corrigir. Intercalar infraestrutura IPREJUN, conhecimentos gerais e estudo de caso TRF3. A meta de 1h30 de hoje foi planejada; não atribuir tempo aos blocos que não foram realizados.
+
+## Atualização da ementa e resposta pendente · 23/12/2026
+
+Raissa respondeu B à questão pendente de cursor composto: correta, após explicação anterior sobre desempate; consulta não informada. Somada à amostra da sessão de 23/12: 9 acertos de primeira escolha em 12 questões elegíveis (75%), com prática guiada. Não é nota de prova. Tempo adicional desta atualização não informado.
+
+O novo [checklist detalhado](./ementa-detalhada-trf3-001.md) substitui a antiga contagem por blocos para acompanhamento: 0/93 itens validados (0%), 11/93 com prática parcial (11,8%) e 82/93 sem evidência suficiente (88,2%). O agrupamento anterior omitiu sustentabilidade; seu 30% era de blocos iniciados, não de conteúdo concluído, e não é comparável ao novo indicador. O critério é operacional, não mede domínio ou nota. Estudo de caso ainda sem diagnóstico.
+
+Próximos passos: começar diagnóstico dos conhecimentos gerais e intercalar conteúdos específicos ainda não avaliados, revisão de SQL/SOLID e estudo de caso. Registrar resultados e tempo real.
