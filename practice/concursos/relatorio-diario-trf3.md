@@ -76,3 +76,47 @@ Raissa respondeu B à questão pendente de cursor composto: correta, após expli
 O novo [checklist detalhado](./ementa-detalhada-trf3-001.md) substitui a antiga contagem por blocos para acompanhamento: 0/93 itens validados (0%), 11/93 com prática parcial (11,8%) e 82/93 sem evidência suficiente (88,2%). O agrupamento anterior omitiu sustentabilidade; seu 30% era de blocos iniciados, não de conteúdo concluído, e não é comparável ao novo indicador. O critério é operacional, não mede domínio ou nota. Estudo de caso ainda sem diagnóstico.
 
 Próximos passos: começar diagnóstico dos conhecimentos gerais e intercalar conteúdos específicos ainda não avaliados, revisão de SQL/SOLID e estudo de caso. Registrar resultados e tempo real.
+
+## Diagnóstico de gerais · 23/12/2026
+
+Questão autoral de argumentação: resposta B, gabarito C (0/1). Acertou o raciocínio sobre médias, mas inferiu causalidade exclusiva sem evidência. Consulta não informada; tempo não informado. Ementa: argumentação passou a parcialmente praticado; 12/93 parciais (12,9%), 0/93 validados e 81/93 sem evidência suficiente. Prosseguir com uma questão por vez.
+
+Segunda questão de gerais, autoral: respondeu A; correta C. Confundiu condição necessária com suficiente; revisar contrapositiva. Total do diagnóstico de gerais: 0/2, sem consulta informada, sem tempo registrado. Percentuais de cobertura não mudaram.
+
+Terceira questão de gerais, autoral: D correta. Identificou condição necessária em situação concreta. Diagnóstico até aqui: 1/3 (33,3%), amostra pequena; consulta não informada. Cobertura sem mudança. Usuária pediu questões recentes de provas reais similares, com fonte, uma por vez.
+
+Quarta questão de gerais, adaptada de VUNESP/TJ-SP 2024: E incorreta, B correta. Tentativa guiada após explicação e tabela-verdade; excluiu indevidamente a possibilidade de antecedente falso e consequente verdadeiro. Total: 1/4 (25%), sendo uma questão com ajuda; consulta não informada. Raciocínio lógico passou a parcialmente praticado: 13/93 (14,0%); 0/93 validados.
+
+Quinta questão de gerais, adaptada de VUNESP TJ-SP 2024: B incorreta, C correta. Identificou relação bidirecional, mas confundiu negação dos fatos com negação do bicondicional. Houve explicações prévias de lógica; consulta não informada. Geral 1/5 (20%), incluindo uma questão explicitamente com ajuda; não é nota de prova. Cobertura sem mudança.
+
+Questão de revisão sobre negação, autoral: B correta após explicação de De Morgan, consulta não informada. Acertou aplicação de ¬(P ∨ Q) ≡ ¬P ∧ ¬Q. Amostra anterior de diagnóstico não é misturada com esta revisão ensinada; item segue parcialmente praticado.
+
+Revisão de De Morgan com expressão aninhada: solução incorreta; aplicou corretamente a etapa externa, mas preservou indevidamente o OU interno. Lembrou corretamente da distributiva. Prática após explicação; consulta não informada; não incorporar à amostra inicial.
+
+Revisão de De Morgan: acertou B em ¬[(P ∨ Q) ∧ R] após explicação anterior e consulta à legenda dos conectivos. Prática guiada, separada do diagnóstico inicial; item permanece parcial.
+
+Revisão de De Morgan: acertou A ao negar (P ∧ Q) ∨ (R ∧ S), após explicações e com legenda. Separado do diagnóstico inicial; cobertura continua parcial.
+
+Revisão de lógica: na negação de P → (Q ∨ R), respondeu A em vez de B após explicação; antecedente deve ser verdadeiro na violação da condicional. Prática guiada separada do diagnóstico inicial; cobertura não alterada.
+
+Revisão de lógica: acertou B na questão do servidor ativo que não recebe solicitações, após explicação da negação de condicional. Prática guiada; consulta não informada; indicador de cobertura permanece igual.
+
+Revisão: B correta em negação de condicional; apresentou derivação P → Q ≡ ¬P ∨ Q e negou corretamente para P ∧ ¬Q. Questão autoral após ensino recente, consulta não informada. Indicadores de cobertura inalterados.
+
+Na retomada da questão anteriormente corrigida, derivou corretamente a negação de P → (Q ∨ R), B. Acerto após ensino em questão repetida; não conta como questão inédita de validação. Cobertura permanece 13/93 parciais e 0/93 validados.
+
+Revisão bicondicional: identificou equivalência às duas condicionais e, após correção guiada, completou corretamente negação da segunda implicação. Não é acerto independente em questão integral; cobertura inalterada.
+
+Revisão de lógica: acertou A e derivou negação de P ↔ ¬Q usando as duas condicionais; questão autoral inédita após ensino, consulta não informada. Pede variar posição das alternativas corretas. Cobertura permanece igual.
+
+Revisão de lógica: acertou C e derivou a negação de condicional com antecedente e consequente compostos. Questão autoral inédita após ensino; consulta não informada; cobertura inalterada.
+
+### Encerramento do estudo de conhecimentos gerais · 23/12/2026
+
+Tempo efetivo não informado: 20h39 e 21h52 são horários de verificação, não uma duração contínua comprovada. No diagnóstico anterior à revisão dirigida, 1/5 (20%); uma das cinco teve ajuda explícita, demais condições de consulta não informadas. Amostra pequena, autoral e adaptada; não é nota de prova. Na revisão posterior, houve erros e acertos após explicações, inclusive derivação correta de negação de condicional composta e bicondicional com termo negado; questão repetida e respostas guiadas não são validação independente.
+
+Ementa: 0/93 concluídos (0%), 13/93 parciais (14,0%), 80/93 sem evidência (86,0%); linha de base anterior 0/93, 11/93 e 82/93, aumento de 2 itens parciais (2,2 pontos percentuais, com arredondamento). Ainda não há nota geral nem previsão confiável de aprovação. As horas totais para atingir a meta diária não podem ser calculadas sem duração efetiva.
+
+Avanços: definição semântica de negação; prova de De Morgan por tabela-verdade; distinção entre bicondicional e condicional; derivação com expressões compostas. Revisar afirmação do consequente, causalidade, contrapositiva, dupla negação e interpretação de P ↔ Q, com questões inéditas intercaladas e questões anteriores verificadas; continuar uma por vez e alternar a posição das respostas certas.
+
+Próxima questão autoral já apresentada e ainda sem resposta: “Se a solicitação foi aprovada e o prazo está aberto, então o documento foi enviado ou o responsável foi avisado.” Pergunta: qual situação nega a afirmação? A) solicitação não aprovada, prazo aberto e documento não enviado; B) solicitação aprovada, prazo fechado e responsável não avisado; C) solicitação aprovada, prazo aberto e pelo menos um entre documento enviado e responsável avisado; D) solicitação aprovada, prazo aberto, documento não enviado e responsável não avisado; E) solicitação aprovada, prazo aberto e pelo menos um entre documento não enviado e responsável não avisado. Não antecipar o gabarito.

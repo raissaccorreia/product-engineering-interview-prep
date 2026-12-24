@@ -8,12 +8,12 @@ Fonte: [edital de abertura, Anexo VI, páginas 51–52 do PDF](https://www.trf3.
 
 Cada linha vale uma unidade de cobertura, apesar de terem extensões diferentes. N = sem evidência suficiente neste acompanhamento; P = parte praticada, sem validação integral; C = conteúdo da linha percorrido e pelo menos duas questões inéditas pertinentes respondidas corretamente, sem ajuda nem consulta. Critério operacional provisório: duas questões não garantem domínio ou aprovação. Ausência de registro não significa ausência de conhecimento prévio. Não somar parcialmente praticados ao percentual concluído.
 
-Linha de base: **0/93 concluídos (0%)**, **11/93 parcialmente praticados (11.8%)** e **82/93 sem evidência suficiente (88.2%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
+Linha de base: **0/93 concluídos (0%)**, **13/93 parcialmente praticados (14.0%)** e **80/93 sem evidência suficiente (86.0%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
 
 | Área | Concluídos | Parciais | Sem evidência | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Português e raciocínio analítico | 0 | 0 | 13 | 13 |
-| Raciocínio lógico-matemático | 0 | 0 | 6 | 6 |
+| Português e raciocínio analítico | 0 | 1 | 12 | 13 |
+| Raciocínio lógico-matemático | 0 | 1 | 5 | 6 |
 | Ética no serviço público e integridade | 0 | 0 | 11 | 11 |
 | Direitos humanos e acessibilidade | 0 | 0 | 8 | 8 |
 | Sustentabilidade e meio ambiente | 0 | 0 | 5 | 5 |
@@ -40,14 +40,14 @@ Linha de base: **0/93 concluídos (0%)**, **11/93 parcialmente praticados (11.8%
 - [ ] **N** — Regência nominal e verbal
 - [ ] **N** — Coordenação, subordinação e conectivos
 - [ ] **N** — Coesão, coerência, reestruturação e equivalência gramatical
-- [ ] **N** — Argumentação, senso crítico, falácias e argumentos apelativos
+- [ ] **P** — Argumentação, senso crítico, falácias e argumentos apelativos
 
 ### Raciocínio lógico-matemático
 
 - [ ] **N** — Relações arbitrárias e dedução de informações
 - [ ] **N** — Raciocínios verbal, matemático e sequencial
 - [ ] **N** — Orientação espacial e temporal; formação de conceitos e discriminação
-- [ ] **N** — Hipóteses, inferência válida e conclusões
+- [ ] **P** — Hipóteses, inferência válida e conclusões
 - [ ] **N** — Proporcionalidade e regra de três simples
 - [ ] **N** — Porcentagem, acréscimos e descontos
 
@@ -161,3 +161,37 @@ A prova discursiva de estudo de caso é acompanhada à parte, pois não é um it
 A partir de 24/12/2026 até 30/01/2027 há 38 dias: 57 horas à referência de 1h30 por dia. Para percorrer os 93 itens uma primeira vez, seria preciso iniciar em média 2.4 itens por dia; concluir os 93 pelo critério acima é mais exigente e não cabe garantir sem medir a duração por item. Priorizar específicos, mas incluir gerais e estudo de caso desde já.
 
 Ao fim de cada sessão, registrar tempo efetivo, itens avançados e concluídos com evidência, questões elegíveis, acertos de primeira tentativa, ajuda/consulta e questões anuladas. Manter o mesmo denominador para medir avanço diário em pontos percentuais; se a ementa ou a divisão mudar, registrar motivo e recalcular linha de base.
+
+## Diagnóstico de conhecimentos gerais · 23/12/2026
+
+- Argumentação e senso crítico: primeira resposta B; correta C. Identificou corretamente que redução da média não garante melhora individual; considerou demonstrada a causalidade pela ausência de outros fatores citados. Exercício autoral, primeira tentativa sem ajuda na questão; consulta não informada. Revisar correlação temporal, hipóteses alternativas e diferença entre falta de evidência e evidência de ausência. Uma questão praticada não valida o item.
+
+- Argumentação e inferência: na segunda questão autoral, respondeu A; gabarito C. Tratou aprovação como condição suficiente para revisão jurídica (afirmação do consequente). Revisar condição suficiente, condição necessária e contrapositiva. Consulta não informada.
+
+- Condição necessária: terceira questão autoral, resposta D correta; identificou que encaminhamento sem registro viola a regra. Consulta não informada. Praticar contrapositiva e condições necessárias em questões de prova.
+
+- Raciocínio lógico, questão adaptada de prova VUNESP TJ-SP 2024: após explicação e tabela-verdade, respondeu E; gabarito B. Considerou somente R falso e A falso, omitindo R falso e A verdadeiro. Tentativa guiada, consulta não informada; praticar o conceito de condicional e a negação de conjunção.
+
+- Bicondicional e negação, questão adaptada de VUNESP TJ-SP 2024 (Psicólogo Judiciário): respondeu B, gabarito C. Identificou corretamente relação bidirecional, mas confundiu negar os dois fatos com negar a equivalência. Praticar casos com valores diferentes. Questão após explicações sobre condicionais; consulta não informada.
+
+- Negação e De Morgan: após explicação e tabela-verdade, acertou B em questão autoral sobre ¬(P ∨ Q), explicou a negação dos termos e a troca do conectivo. Prática após ensino, consulta não informada; reforçar transformação de expressões aninhadas e justificativa semântica.
+
+- Negação aninhada: reconheceu corretamente a distributiva e que não era necessária; obteve ¬P ∨ (¬Q ∨ ¬R), trocando incorretamente o conectivo interno. Correto: ¬P ∨ (¬Q ∧ ¬R). Praticar De Morgan por etapas e conferir contraexemplo. Consulta não informada; prática após explicação.
+
+- Negação aninhada: respondeu B corretamente para ¬[(P ∨ Q) ∧ R], após explicação anterior e consulta à legenda dos conectivos; evidência de prática guiada, não validação independente.
+
+- De Morgan com dois grupos: acertou A para negação de (P ∧ Q) ∨ (R ∧ S), explicando negação dos termos e troca de conectivos. Questão autoral após explicações; com legenda visível, outras consultas não informadas. Não valida o item integral.
+
+- Negação da condicional: após explicação de P → X ≡ ¬P ∨ X e ¬(P → X) ≡ P ∧ ¬X, escolheu A em vez de B para negar P → (Q ∨ R). Confundiu valor do antecedente na violação da condicional; reforçar com tabela e exemplos. Questão guiada; consulta não informada.
+
+- Condicional: após explicação detalhada, acertou B na questão autoral do servidor: antecedente verdadeiro e consequente falso tornam P → Q falsa. Prática guiada, consulta não informada; verificar aplicação independente depois.
+
+- Negação de condicional: identificou P e Q, reescreveu P → Q como ¬P ∨ Q e derivou corretamente P ∧ ¬Q, alternativa B, em questão autoral. Após ensino recente; consulta não informada. Item permanece parcial.
+
+- Retomada da mesma questão de negação de P → (Q ∨ R): derivou corretamente ¬[¬P ∨ (Q ∨ R)] ≡ P ∧ (¬Q ∧ ¬R), B. Repetição de questão já corrigida após ensino, consulta não informada; evidência de recuperação, não questão inédita para validação.
+
+- Bicondicional: identificou P ↔ Q como (P → Q) ∧ (Q → P). Após correção guiada sobre parênteses e negação da seta, completou ¬(Q → P) = Q ∧ ¬P. Praticar derivação integral inédita; consulta não informada.
+
+- Negação de bicondicional com termo negado: derivou (P ∧ Q) ∨ (¬Q ∧ ¬P), alternativa A correta. Questão autoral inédita após explicações de bicondicional; consulta não informada. Evidência parcial de inferência, não valida integralmente a linha.
+
+- Condicional com blocos compostos: derivou ¬[(P ∧ Q) → (R ∨ S)] ≡ (P ∧ Q) ∧ (¬R ∧ ¬S), C correta. Questão autoral inédita após explicações; consulta não informada. Evidência parcial, não valida toda a linha.
