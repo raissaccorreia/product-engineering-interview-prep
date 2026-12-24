@@ -128,3 +128,7 @@ Próxima questão autoral já apresentada e ainda sem resposta: “Se a solicita
 - Revisão posterior de negações e condicionais: 8/10 corretas (80%), após ensino; inclui uma questão repetida, apoio/legenda e consultas não informadas. Exercício de derivação conduzido em etapas sem resposta integral independente não é contado como questão separada. Questão final sobre solicitação ficou sem resposta e está excluída.
 - Total descritivo: 18/27 (66,7%), soma de amostras distintas e guiadas; não é estimativa de nota de prova. As 12 questões da sessão anterior incluem a resposta de cursor composto e não devem ser contadas novamente.
 - Itens de ementa formalmente validados: 0/93; 13/93 parcialmente praticados, 80/93 sem evidência suficiente. Não estimar número de conceitos dominados apenas por acertos guiados. Tempo efetivo não informado.
+
+### Planejamento diário até 30/01 · 23/12/2026
+
+Criado [cronograma diário](./plano-diario-trf3-ate-30-01.md) de 38 dias, cobrindo explicitamente 93/93 itens até 24/01, três simulados e revisão final. Estimativa inicial 122h, média 3h13/dia, sujeita a medição e revisão; compromisso é concluir o pacote do dia, e não interromper automaticamente pela hora estimada. Faltas e excesso de tempo devem ser registrados e replanejados; cronograma não garante validação integral nem aprovação. Dias de prova simulada exigem 6h e disponibilidade não verificada.
