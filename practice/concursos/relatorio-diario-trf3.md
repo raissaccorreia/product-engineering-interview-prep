@@ -120,3 +120,11 @@ Ementa: 0/93 concluídos (0%), 13/93 parciais (14,0%), 80/93 sem evidência (86,
 Avanços: definição semântica de negação; prova de De Morgan por tabela-verdade; distinção entre bicondicional e condicional; derivação com expressões compostas. Revisar afirmação do consequente, causalidade, contrapositiva, dupla negação e interpretação de P ↔ Q, com questões inéditas intercaladas e questões anteriores verificadas; continuar uma por vez e alternar a posição das respostas certas.
 
 Próxima questão autoral já apresentada e ainda sem resposta: “Se a solicitação foi aprovada e o prazo está aberto, então o documento foi enviado ou o responsável foi avisado.” Pergunta: qual situação nega a afirmação? A) solicitação não aprovada, prazo aberto e documento não enviado; B) solicitação aprovada, prazo fechado e responsável não avisado; C) solicitação aprovada, prazo aberto e pelo menos um entre documento enviado e responsável avisado; D) solicitação aprovada, prazo aberto, documento não enviado e responsável não avisado; E) solicitação aprovada, prazo aberto e pelo menos um entre documento não enviado e responsável não avisado. Não antecipar o gabarito.
+
+### Contagem consolidada de questões · 23/12/2026
+
+- Paginação e testes: 9/12 corretas (75%), incluindo a retomada guiada do cursor composto. Uma questão ambígua anterior descartada.
+- Diagnóstico de gerais antes da revisão: 1/5 correta (20%); uma tentativa explicitamente guiada.
+- Revisão posterior de negações e condicionais: 8/10 corretas (80%), após ensino; inclui uma questão repetida, apoio/legenda e consultas não informadas. Exercício de derivação conduzido em etapas sem resposta integral independente não é contado como questão separada. Questão final sobre solicitação ficou sem resposta e está excluída.
+- Total descritivo: 18/27 (66,7%), soma de amostras distintas e guiadas; não é estimativa de nota de prova. As 12 questões da sessão anterior incluem a resposta de cursor composto e não devem ser contadas novamente.
+- Itens de ementa formalmente validados: 0/93; 13/93 parcialmente praticados, 80/93 sem evidência suficiente. Não estimar número de conceitos dominados apenas por acertos guiados. Tempo efetivo não informado.
