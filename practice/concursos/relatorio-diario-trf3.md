@@ -132,3 +132,59 @@ Próxima questão autoral já apresentada e ainda sem resposta: “Se a solicita
 ### Planejamento diário até 30/01 · 23/12/2026
 
 Criado [cronograma diário](./plano-diario-trf3-ate-30-01.md) de 38 dias, cobrindo explicitamente 93/93 itens até 24/01, três simulados e revisão final. Estimativa inicial 122h, média 3h13/dia, sujeita a medição e revisão; compromisso é concluir o pacote do dia, e não interromper automaticamente pela hora estimada. Faltas e excesso de tempo devem ser registrados e replanejados; cronograma não garante validação integral nem aprovação. Dias de prova simulada exigem 6h e disponibilidade não verificada.
+
+## Sessão de 24/12/2026 · em andamento
+
+Primeira questão: retomada autoral sobre negação de condicional composta; D correta, com tradução e derivação justificadas. Questão apresentada na véspera após prática da mesma estrutura; consulta não informada. Parcial da sessão 1/1; item de inferência permanece parcialmente praticado. Próximo pacote: redação oficial, ortografia, acentuação, crase e interpretação. Tempo efetivo ainda não informado.
+
+Segunda questão de hoje, adaptada de VUNESP SPTrans 2024: marcou C corretamente, mas raciocinou que a segunda lacuna não teria crase; resposta e justificativa parcialmente inconsistentes. Primeiro contato com crase; consulta não informada. Sessão 2/2 escolhas corretas, uma com justificativa parcialmente divergente; ementa 14/93 parciais (15,1%), 0/93 validados, 79/93 sem evidência.
+
+Terceira questão da sessão: C correta em questão autoral sobre crase, com justificativa das três lacunas e teste do masculino. Após explicação recente, consulta não informada. Escolhas 3/3, incluindo uma questão com justificativa parcialmente divergente. Ementa inalterada.
+
+Quarta questão da sessão: D correta em questão autoral de acentuação; identificou ideia, voo, herói e saída. Quatro escolhas corretas em quatro questões, uma com justificativa parcialmente divergente e questões após explicações anteriores; não equivale a nota de prova. Consulta não informada. Ementa permanece em 14/93 parciais e 0/93 validados.
+
+Quinta questão da sessão: C correta em interpretação autoral, escolha sem justificativa detalhada; consulta não informada. Cinco escolhas corretas em cinco, incluindo uma justificativa parcialmente divergente e questões com ensino prévio; amostra pequena. Interpretação passou a parcial: 15/93 (16,1%), 0/93 validados, 78/93 sem evidência. Pediu explicação sistemática de acentuação.
+
+Sexta questão de 24/12: B correta em questão autoral sobre acentuação, logo após explicação; sem justificativa detalhada, consulta não informada. Escolhas 6/6, uma com justificativa parcialmente divergente e várias após ensino. Ementa permanece 15/93 parciais, 0/93 validados.
+
+Sétima questão da sessão: redação oficial, concordância com Vossa Senhoria; primeiro sugeriu A, depois cogitou C sob hipótese de terceira pessoa. Gabarito C, resposta incerta; não atribuir acerto inequívoco. Seis escolhas corretas anteriores, uma justificativa parcialmente divergente; ementa 16/93 parciais (17,2%), 0/93 validados, 77/93 sem evidência.
+
+Oitava questão: B correta em concordância com Vossa Excelência após explicação da mesma regra; perguntou sobre generalização para pronomes de tratamento. Seis escolhas anteriores inequívocas corretas, uma resposta anterior hesitante e esta correta após ensino. Ementa inalterada.
+
+Nona questão: D correta em concordância com Vossa Excelência e magistrada, após explicação direta. Consulta não informada. Parcial: oito escolhas corretas e uma resposta hesitante entre A e C; em uma das oito a justificativa divergiu parcialmente. Ementa inalterada.
+
+Décima questão: C na distinção Vossa/Sua, esperada B; usuária expressou incerteza e pediu explicação de seu/vosso. Enunciado não explicitou tratamentos dos cargos: não contar na taxa de acerto devido a possível ambiguidade. Próximo passo: ensinar referência direta/terceira pessoa e concordância dos possessivos.
+
+Questão seguinte de redação oficial: C correta após explicação de Vossa/Sua e possessivos; sem justificativa detalhada, consulta não informada. A questão anterior permanece excluída da taxa por enunciado incompleto. Redação oficial parcialmente praticada, não validada.
+
+Questão autoral de redação oficial: C correta; justificou ambiguidade do possessivo. Usuária pediu esclarecer que autoral identifica origem e redação oficial a matéria. Consulta não informada; item continua parcial.
+
+Questão de sinonímia adaptada VUNESP/TRF3 2024 Q3231308: C correta, sem justificativa detalhada e consulta não informada. Item de sinonímia/antonímia/pontuação/pronomes antecipado e parcialmente praticado: 17/93 parciais (18,3%), 0/93 validados, 76/93 sem evidência.
+
+Questão autoral de interpretação e gênero: B correta, distinguindo informação de avaliação; sem justificativa detalhada, consulta não informada. Pacote de 24/12: 3/3 itens iniciados, 0/3 comprovadamente percorridos e validados; restam redação oficial em atributos/estrutura, ortografia e prática mista de acentuação e crase, gêneros/contexto histórico e verificação sem consulta. Tempo efetivo ainda não informado.
+
+Questão autoral sobre impessoalidade na redação oficial: C correta, resposta sem justificativa detalhada; consulta não informada. Progredir para estrutura e demais atributos, sem tratar item como validado.
+
+Questão autoral de redação oficial sobre concisão e clareza: C correta, sem justificativa detalhada e consulta não informada. Próximo tópico: gêneros e contexto.
+
+Questão autoral de gêneros/finalidade: B correta; sem justificativa detalhada e consulta não informada. Avançar para contexto histórico, ainda pendente no item de interpretação.
+
+Questão autoral introdutória sobre texto e contexto histórico: B correta; sem justificativa detalhada, consulta não informada. Usuária avaliou as últimas questões como fáceis. Aumentar dificuldade e priorizar questões de provas recentes identificadas; não estimar desempenho competitivo pela amostra introdutória.
+
+Questão adaptada da VUNESP/TRF3 2024 Q3231630: C correta, equivalência concessiva; sem justificativa detalhada e consulta não informada. Manter dificuldade e alternativas plausíveis; item segue parcial.
+
+Questão autoral de interpretação sobre causalidade e média: C correta, com alternativas próximas, sem justificativa detalhada e consulta não informada.
+
+Questão de concordância adaptada da VUNESP TRF3 2024 Q3231631: E, correta B. Na escolha selecionou adequadamente as duas primeiras lacunas e errou a terceira (passiva sintética). Raciocínio e consulta não informados. Concordância antecipada passou a parcialmente praticada: 18/93 (19,4%), 0/93 validados e 75/93 sem evidência.
+
+Após marcar E e antes de receber a explicação, Raissa corrigiu espontaneamente a terceira lacuna, observando que “os documentos” está no plural. Preservar a primeira escolha e registrar a autocorreção, sem contar a mesma questão duas vezes.
+
+### Pausa da sessão · 24/12/2026
+
+Tempo efetivo relatado por Raissa: 1h30. Ela percebeu desconcentração e pode retomar mais tarde hoje. Contagem reconstruída da conversa: 21 questões tentadas, das quais 18 acertos inequívocos, uma escolha inicial incorreta com autocorreção antes de receber explicação, uma resposta incerta entre A e C (C era correta) e uma questão excluída por enunciado insuficiente. Entre as 19 questões com escolha inicial inequívoca e enunciado elegível, 18/19 = 94,7%; inclui questões autorais introdutórias, exercícios após explicação e uma escolha correta com justificativa parcialmente divergente. Não representa nota de prova e não é diretamente comparável ao diagnóstico anterior. Questão pendente não incluída. Consulta em geral não informada.
+
+Cobertura: 18/93 parciais (19,4%), ante 13/93 (14,0%) no início do dia, +5 itens e +5,4 pontos percentuais, decorrentes de exercícios em redação oficial, ortografia/acentuação/crase, interpretação/gêneros/contexto, sinonímia e concordância; 0/93 validados, 75/93 sem evidência. Nenhum dos três itens do pacote foi comprovadamente percorrido integralmente. Falta percorrer estrutura e atributos restantes de redação oficial, ortografia e prática mista de acentuação/crase, e aprofundar gêneros/contexto com questões adequadas; depois testar em questões novas sem ajuda/consulta.
+
+Próxima questão autoral já apresentada e sem resposta: “Qual frase apresenta concordância adequada na norma-padrão? A) Analisam-se os relatórios e precisa-se de servidores. B) Analisa-se os relatórios e precisam-se de servidores. C) Analisam-se os relatórios e precisam-se de servidores. D) Analisa-se os relatórios e precisa-se de servidores. E) Analisam-se os relatórios e precisa-se servidores.” Não antecipar gabarito.
+
+Preferências: uma questão por vez, priorizar provas recentes e similares com fonte e gabarito verificáveis, identificar origens e adaptações, formular distratores plausíveis e não presumir facilidade da prova pelos exercícios introdutórios. O painel do Vault estava indisponível na pausa.

@@ -8,11 +8,11 @@ Fonte: [edital de abertura, Anexo VI, páginas 51–52 do PDF](https://www.trf3.
 
 Cada linha vale uma unidade de cobertura, apesar de terem extensões diferentes. N = sem evidência suficiente neste acompanhamento; P = parte praticada, sem validação integral; C = conteúdo da linha percorrido e pelo menos duas questões inéditas pertinentes respondidas corretamente, sem ajuda nem consulta. Critério operacional provisório: duas questões não garantem domínio ou aprovação. Ausência de registro não significa ausência de conhecimento prévio. Não somar parcialmente praticados ao percentual concluído.
 
-Linha de base: **0/93 concluídos (0%)**, **13/93 parcialmente praticados (14.0%)** e **80/93 sem evidência suficiente (86.0%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
+Linha de base: **0/93 concluídos (0%)**, **18/93 parcialmente praticados (19.4%)** e **75/93 sem evidência suficiente (80.6%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
 
 | Área | Concluídos | Parciais | Sem evidência | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Português e raciocínio analítico | 0 | 1 | 12 | 13 |
+| Português e raciocínio analítico | 0 | 6 | 7 | 13 |
 | Raciocínio lógico-matemático | 0 | 1 | 5 | 6 |
 | Ética no serviço público e integridade | 0 | 0 | 11 | 11 |
 | Direitos humanos e acessibilidade | 0 | 0 | 8 | 8 |
@@ -28,14 +28,14 @@ Linha de base: **0/93 concluídos (0%)**, **13/93 parcialmente praticados (14.0%
 
 ### Português e raciocínio analítico
 
-- [ ] **N** — Redação oficial
-- [ ] **N** — Ortografia, acentuação e crase
-- [ ] **N** — Interpretação, gêneros textuais e contexto histórico
+- [ ] **P** — Redação oficial
+- [ ] **P** — Ortografia, acentuação e crase
+- [ ] **P** — Interpretação, gêneros textuais e contexto histórico
 - [ ] **N** — Denotação, conotação e figuras de linguagem
 - [ ] **N** — Discurso direto, indireto e indireto livre; intertextualidade
 - [ ] **N** — Morfossintaxe, estrutura e formação de palavras
-- [ ] **N** — Sinonímia, antonímia, pontuação e pronomes
-- [ ] **N** — Concordância nominal e verbal; flexões nominais e verbais
+- [ ] **P** — Sinonímia, antonímia, pontuação e pronomes
+- [ ] **P** — Concordância nominal e verbal; flexões nominais e verbais
 - [ ] **N** — Vozes verbais; correlação de tempos e modos
 - [ ] **N** — Regência nominal e verbal
 - [ ] **N** — Coordenação, subordinação e conectivos
@@ -195,3 +195,49 @@ Ao fim de cada sessão, registrar tempo efetivo, itens avançados e concluídos 
 - Negação de bicondicional com termo negado: derivou (P ∧ Q) ∨ (¬Q ∧ ¬P), alternativa A correta. Questão autoral inédita após explicações de bicondicional; consulta não informada. Evidência parcial de inferência, não valida integralmente a linha.
 
 - Condicional com blocos compostos: derivou ¬[(P ∧ Q) → (R ∨ S)] ≡ (P ∧ Q) ∧ (¬R ∧ ¬S), C correta. Questão autoral inédita após explicações; consulta não informada. Evidência parcial, não valida toda a linha.
+
+## Diagnóstico · 24/12/2026
+
+- Condicionais e inferência lógica: acertou D na questão autoral pendente, traduziu os quatro fatos em proposições e derivou corretamente ¬[(P ∧ Q) → (R ∨ S)] = (P ∧ Q) ∧ ¬R ∧ ¬S. Questão apresentada no dia anterior após ensino da mesma estrutura; consulta não informada. Evidência de retomada, não validação integral do item.
+
+- Crase: escolheu C corretamente em questão adaptada VUNESP SPTrans 2024; justificou ausência de crase antes do verbo e presença na última lacuna, mas hesitou na segunda e afirmou inicialmente que seria sem crase, incompatível com a alternativa marcada. Esclarecer preposição e artigo; consulta não informada.
+
+- Crase: acertou C em questão autoral inédita, identificou fusão de preposição e artigo no plural, ausência de crase antes de “uma” e explicou teste do masculino na terceira lacuna. Após explicação recente, consulta não informada; item permanece parcial.
+
+- Acentuação: escolheu D corretamente em questão autoral, reconheceu ideia e voo sem acento e herói e saída com acento. Referiu-se à reforma ortográfica, consulta não informada; questão após ensino de crase, sem explicação prévia das regras de acentuação nesta sessão. Item amplo permanece parcial.
+
+- Interpretação: C correta em questão autoral sobre digitalização e barreiras; escolha sem justificativa detalhada. Consulta não informada; uma questão não valida o item. Pediu explicação sistemática das regras de acentuação.
+
+- Acentuação: escolheu B corretamente em questão autoral de classificação de médico como proparoxítona e hiato em país. Resposta logo após tutorial, sem justificativa detalhada; consulta não informada. O item amplo segue parcial.
+
+- Redação oficial: em questão autoral de concordância com Vossa Senhoria, inicialmente cogitou A pelo pronome vós, mas levantou condicionalmente C por possível concordância de terceira pessoa. Gabarito C; registrar incerteza, sem contar como acerto inequívoco. Consulta não informada.
+
+- Redação oficial: após explicação da terceira pessoa, acertou B para concordância com Vossa Excelência e solicitou generalização para pronomes de tratamento. Questão autoral guiada por ensino recente; consulta não informada.
+
+- Redação oficial: acertou D na concordância verbal e nominal com Vossa Excelência dirigida a magistrada, logo após explicação da regra; consulta não informada.
+
+- Redação oficial: escolheu C com dúvida em questão autoral sobre Vossa para interlocutor e Sua para pessoa mencionada; alternativa esperada B. Solicitou explicação da distinção entre tratamento e possessivos seu/vosso; consulta não informada. Enunciado não esclarecia o tratamento atribuído a cada cargo; foco no contraste direto/terceira pessoa, cautela com ambiguidade contextual.
+
+- Redação oficial: após explicação da distinção Vossa/Sua e do possessivo de terceira pessoa, acertou C em questão autoral com tratamentos explicitados. Resposta sem justificativa detalhada; consulta não informada; item continua parcial.
+
+- Redação oficial, clareza: acertou C em questão autoral e explicou a ambiguidade de possessivo “seu”, que pode apontar para coordenadora ou diretora. Pediu distinção entre fonte autoral e matéria redação oficial. Consulta não informada; item permanece parcial.
+
+- Sinonímia contextual: acertou C em questão adaptada da VUNESP TRF3 2024 Q3231308, sem justificativa detalhada; consulta não informada. Só sinonímia foi praticada, não todo o item com antonímia, pontuação e pronomes.
+
+- Interpretação e gêneros: acertou B em questão autoral sobre distinção entre trecho informativo e avaliação de consequência; resposta sem justificativa detalhada, consulta não informada. Item permanece parcial.
+
+- Redação oficial: acertou C em questão autoral sobre impessoalidade como atuação institucional, sem justificativa detalhada; consulta não informada. Item continua parcial.
+
+- Redação oficial: acertou C em questão autoral sobre clareza e concisão preservando prazo e finalidade; sem justificativa detalhada, consulta não informada.
+
+- Interpretação e gêneros: acertou B em questão autoral sobre finalidades informativa, avaliativa e instrucional; sem justificativa detalhada, consulta não informada. Contexto histórico ainda não percorrido; item parcial.
+
+- Texto e contexto: acertou B em questão autoral introdutória de 1995, sem justificativa detalhada; classificou as questões recentes como fáceis e pediu nível de concurso. Consulta não informada. Item permanece parcial, não se infere domínio da prova.
+
+- Interpretação: acertou C em questão adaptada VUNESP TRF3 2024 Q3231630, reconhecendo substituição concessiva de embora por apesar de; sem justificativa detalhada, consulta não informada. Item permanece parcial.
+
+- Interpretação e argumentação: acertou C em questão autoral de maior complexidade sobre média, causalidade e diferença entre grupos; resposta sem justificativa detalhada, consulta não informada.
+
+- Concordância verbal: respondeu E em questão adaptada de VUNESP TRF3 2024 Q3231631; gabarito B. Escolheu corretamente plural de “foram analisados” e singular de “parece haver”, mas não concordou “encontram” com “os documentos” na passiva sintética. Não informou raciocínio ou consulta. Concordância foi antecipada e está parcial; revisar sujeito e voz passiva sintética.
+
+- Autocorreção: antes de receber a explicação da questão anterior, reconheceu espontaneamente que “os documentos” está no plural. Preservar a primeira escolha E na contagem.
