@@ -2,6 +2,14 @@
 
 Data-base: 23/12/2026. Período de 24/12/2026 a 30/01/2027: 38 dias corridos. Concurso: Analista Judiciário, Análise de Sistemas de Informação, código 001; prova prevista 31/01/2027. Base: [ementa detalhada](./ementa-detalhada-trf3-001.md) e [edital oficial, Anexo VI e quadro das provas](https://www.trf3.jus.br/documentos/sege/RING_-_Concursos/2026/Editais/Edital_01_2026_completo.pdf).
 
+## Ajuste em 25/12: saldo de 24/12
+
+O pacote de 24/12 foi iniciado, mas não concluído. Pendências: estrutura e atributos de redação oficial; ortografia e prática mista de acentuação/crase; aprofundamento de gêneros/contexto e verificação em questões. Não foram medidas horas restantes. Em 25/12, retomar concordância e avançar no pacote de governança; distribuir o saldo de português nos próximos blocos de revisão e em 26/12, acrescentando tempo quando necessário. Até medir o ritmo, a data de cobertura integral de 24/01 e 122h permanecem projeções, não garantias. Ao final de cada sessão, replanejar datas e horas de acordo com saldo e disponibilidade, tanto em atraso quanto em adiantamento; registrar conteúdos previstos, efetivamente percorridos e validados separadamente.
+
+## Pausa de 25/12: saldo atualizado
+
+O pacote de 25/12 foi iniciado, mas não validado integralmente. Foram introduzidos alinhamento de TI, PETI/PDTI, BSC, KGI/OKR e COBIT 2019; é necessário revisar e testar os assuntos com questões pertinentes. ITIL v4 e Sistema de Valor de Serviço seguem pendentes. O pacote de português de 24/12 também está incompleto. Sem duração efetiva informada, não é possível determinar quantas horas faltam para os pacotes. Ao retomar, começar pela questão pendente sobre qualidade da informação, retomar os saldos de 24 e 25/12 e ajustar o pacote de 26/12 e os dias posteriores segundo o ritmo e tempo disponíveis, sem omitir temas. As datas e 122h continuam estimativas a recalcular após medir o tempo.
+
 ## Compromisso de cada dia
 
 A meta é concluir o pacote do dia, não parar ao bater o relógio. As horas são previsão para reservar agenda, não limite nem garantia: registrar tempo real e recalcular caso o pacote transborde. Para marcar primeira passagem, percorrer todos os itens nomeados, responder e corrigir questões pertinentes e anotar pendências; é diferente de validar integralmente um item ou dominar matéria. Preservar questões reais de fonte e gabarito conferidos, intercaladas com autorais identificadas, uma por vez.

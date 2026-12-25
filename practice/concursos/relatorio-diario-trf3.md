@@ -188,3 +188,43 @@ Cobertura: 18/93 parciais (19,4%), ante 13/93 (14,0%) no início do dia, +5 iten
 Próxima questão autoral já apresentada e sem resposta: “Qual frase apresenta concordância adequada na norma-padrão? A) Analisam-se os relatórios e precisa-se de servidores. B) Analisa-se os relatórios e precisam-se de servidores. C) Analisam-se os relatórios e precisam-se de servidores. D) Analisa-se os relatórios e precisa-se de servidores. E) Analisam-se os relatórios e precisa-se servidores.” Não antecipar gabarito.
 
 Preferências: uma questão por vez, priorizar provas recentes e similares com fonte e gabarito verificáveis, identificar origens e adaptações, formular distratores plausíveis e não presumir facilidade da prova pelos exercícios introdutórios. O painel do Vault estava indisponível na pausa.
+
+## Sessão de 25/12/2026 · em andamento
+
+Retomada da questão autoral de concordância iniciada em 24/12: D incorreta, A correta; dúvida sobre plural. Consulta não informada; primeira resposta de hoje 0/1. Conteúdo anterior pendente: estrutura e atributos restantes de redação oficial, ortografia e revisão mista de acentuação/crase, aprofundar gêneros/contexto. Hoje também estão previstos planejamento estratégico, PETI/PDTI e indicadores, COBIT 2019 e ITIL v4. Usuária determinou adaptar continuamente o cronograma a atrasos ou avanços; não marcar pacote 24/12 concluído sem evidência, planejar redistribuição proporcional ao tempo e avanço real. Tempo efetivo da sessão ainda não informado.
+
+Segunda questão de 25/12: C correta em concordância, após explicação e com pista; sem justificativa detalhada, consulta não informada. Parcial: 1/2 questões com primeira escolha correta, com condições diferentes; próxima matéria governança e planejamento de TI.
+
+Terceira questão de 25/12: A correta com incerteza em questão autoral de governança versus gestão, sem justificativa detalhada e consulta não informada. Alinhamento estratégico parcialmente iniciado: 19/93 parciais (20,4%), 0/93 validados, 74/93 sem evidência. Parcial de escolhas iniciais 2/3, sendo uma resposta guiada e uma com incerteza.
+
+PETI/PDTI: usuária inicialmente não conhecia siglas e pediu ensino, sem tentativa inicial; após explicação respondeu B corretamente. Questão guiada, consulta não informada. Item de instrumentos passou a parcial (BSC/KGI/OKR pendentes): 20/93 parciais (21,5%), 0/93 validados, 73/93 sem evidência.
+
+PETI/PDTI: C correta em cenário novo sobre organização sem PETI separado, após explicação da exceção; sem justificativa detalhada, consulta não informada. Próxima etapa: apresentar BSC antes de exercitar.
+
+BSC: B correta em questão autoral após explicação; tempo de atendimento mapeado a processos internos e capacitação a aprendizado e crescimento. Indicadores podem apoiar mais de uma perspectiva conforme o mapa estratégico. Sem justificativa detalhada; consulta não informada. Próximos termos KGI e OKR.
+
+OKR: C correta em questão autoral após explicação de objetivo e resultado-chave; sem justificativa detalhada, consulta não informada. KGI foi apresentado mas não avaliado em questão própria; item permanece parcial. Próximo tema COBIT 2019.
+
+COBIT 2019: E correta em identificação de EDM após explicação; usuária pediu história, ISACA e versões para contexto. Item parcialmente praticado (princípios e maturidade pendentes): 21/93 parciais (22,6%), 0/93 validados e 72/93 sem evidência.
+
+COBIT 2019: identificou corretamente EDM e MEA em questão autoral após explicação dos domínios; consulta não informada. Conteúdo segue parcial; próximo passo princípios do sistema de governança.
+
+COBIT 2019: B correta em questão autoral sobre caráter dinâmico e adaptação do sistema de governança após explicação dos princípios; sem justificativa detalhada, consulta não informada. Próximo passo: capacidade e maturidade.
+
+COBIT: B correta em questão autoral introdutória sobre evidência de execução versus política formal; usuária criticou dificuldade muito baixa e pediu questões de concursos reais. Não usar questão para inferir preparo competitivo. Buscar fonte e contexto, adaptar com identificação; uma questão por vez.
+
+Questão adaptada FGV TJ-RJ Analista Sistemas 2026 Q4313634: E incorreta, esperada D; COBIT não determina estratégia específica universal. Sem justificativa detalhada; consulta não informada. Praticar papel de framework e alinhamento estratégico; ementa permanece parcial.
+
+Adaptação FCC SEFAZ-SP 2026 Q4377771: B correta; usuária considerou mais fácil, pois os distratores foram simplificados. Consulta não informada; não é comparável à prova original. Próxima questão deve usar prova identificada e preservar plausibilidade.
+
+Adaptação VUNESP PREVCOM 2026 Q4703695 sobre critérios de qualidade da informação: escolheu B por eliminação declarando não conhecer categorias; associação correta é A, conferida na figura 6.4 do COBIT 2019. Erro diagnóstico antes do ensino, consulta não informada. Próximo passo: explicar três categorias e critérios; não deduzir desempenho geral a partir de uma questão.
+
+### Pausa da sessão · 25/12/2026
+
+Raissa pausou para receber visitas de Natal; duração efetiva não informada. Na conversa, 14 questões com tentativa inicial: 11 acertos e 3 erros (78,6%). A amostra mistura diagnóstico e prática imediatamente após explicações, uma escolha correta com incerteza e adaptações autorais que simplificaram distratores; não representa nota de prova e não é comparável ao dia anterior. No erro sobre qualidade de informação (VUNESP PREVCOM 2026 Q4703695), ela declarou antes do chute que não conhecia as categorias; o conteúdo foi explicado depois. A questão de interpretabilidade apresentada em seguida ficou sem resposta e não entra na contagem.
+
+Ementa: 21/93 itens parciais (22,6%), 0/93 validados e 72/93 sem evidência, ante 18/93 parciais (19,4%) no início do dia: +3 itens parcialmente praticados, +3,2 pontos percentuais. Itens iniciados de hoje: alinhamento de TI, PETI/PDTI/BSC/KGI/OKR e COBIT 2019. Nenhum pacote completo foi confirmado. ITIL v4 e Sistema de Valor de Serviço ainda não foram estudados; princípios e maturidade do COBIT e critérios de qualidade precisam de revisão e questões originais adequadas. Português de 24/12 continua parcialmente pendente.
+
+Próxima questão autoral pendente, apresentada após ensinar os critérios de qualidade da informação do COBIT: “Um relatório contém dados corretos e está disponível para usuários autorizados. Porém, siglas e unidades não são explicadas, dificultando a análise. Qual critério está mais diretamente relacionado ao problema?” Alternativas: A acurácia/intrínseca; B interpretabilidade/contextual; C disponibilidade/segurança, privacidade e acessibilidade; D reputação/intrínseca; E acesso restrito/segurança, privacidade e acessibilidade. Não antecipar resposta.
+
+Preferência explicitada: as siglas e os 15 critérios precisam de revisões espaçadas, aplicação e fichas/explicações; priorizar questões recentes de provas reais, próximas ao nível de concurso, com fonte, gabarito verificado, adaptação identificada e distratores plausíveis. Uma pergunta por vez. Painel de avaliações indisponível.

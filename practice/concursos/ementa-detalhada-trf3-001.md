@@ -8,7 +8,7 @@ Fonte: [edital de abertura, Anexo VI, páginas 51–52 do PDF](https://www.trf3.
 
 Cada linha vale uma unidade de cobertura, apesar de terem extensões diferentes. N = sem evidência suficiente neste acompanhamento; P = parte praticada, sem validação integral; C = conteúdo da linha percorrido e pelo menos duas questões inéditas pertinentes respondidas corretamente, sem ajuda nem consulta. Critério operacional provisório: duas questões não garantem domínio ou aprovação. Ausência de registro não significa ausência de conhecimento prévio. Não somar parcialmente praticados ao percentual concluído.
 
-Linha de base: **0/93 concluídos (0%)**, **18/93 parcialmente praticados (19.4%)** e **75/93 sem evidência suficiente (80.6%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
+Linha de base: **0/93 concluídos (0%)**, **21/93 parcialmente praticados (22.6%)** e **72/93 sem evidência suficiente (77.4%)**. A distribuição em linhas e o peso igual são escolhas de acompanhamento, não peso oficial nem estimativa de nota. A nota e a cobertura ponderada por prova não estão medidas.
 
 | Área | Concluídos | Parciais | Sem evidência | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -17,7 +17,7 @@ Linha de base: **0/93 concluídos (0%)**, **18/93 parcialmente praticados (19.4%
 | Ética no serviço público e integridade | 0 | 0 | 11 | 11 |
 | Direitos humanos e acessibilidade | 0 | 0 | 8 | 8 |
 | Sustentabilidade e meio ambiente | 0 | 0 | 5 | 5 |
-| Governança e gestão de TI | 0 | 0 | 8 | 8 |
+| Governança e gestão de TI | 0 | 3 | 5 | 8 |
 | Engenharia de software e arquitetura | 0 | 4 | 6 | 10 |
 | Banco de dados e engenharia de dados | 0 | 5 | 7 | 12 |
 | DevOps, DevSecOps e testes | 0 | 2 | 6 | 8 |
@@ -86,9 +86,9 @@ Linha de base: **0/93 concluídos (0%)**, **18/93 parcialmente praticados (19.4%
 
 ### Governança e gestão de TI
 
-- [ ] **N** — Planejamento estratégico de TI e alinhamento ao negócio jurisdicional
-- [ ] **N** — PETI, PDTI, BSC, KGIs e OKRs
-- [ ] **N** — COBIT 2019: princípios, objetivos e maturidade
+- [ ] **P** — Planejamento estratégico de TI e alinhamento ao negócio jurisdicional
+- [ ] **P** — PETI, PDTI, BSC, KGIs e OKRs
+- [ ] **P** — COBIT 2019: princípios, objetivos e maturidade
 - [ ] **N** — ITIL v4 e Sistema de Valor de Serviço
 - [ ] **N** — PMBOK 7: princípios e domínios
 - [ ] **N** — Scrum, Kanban, XP, Lean e agilidade em escala; abordagens híbridas
@@ -241,3 +241,33 @@ Ao fim de cada sessão, registrar tempo efetivo, itens avançados e concluídos 
 - Concordância verbal: respondeu E em questão adaptada de VUNESP TRF3 2024 Q3231631; gabarito B. Escolheu corretamente plural de “foram analisados” e singular de “parece haver”, mas não concordou “encontram” com “os documentos” na passiva sintética. Não informou raciocínio ou consulta. Concordância foi antecipada e está parcial; revisar sujeito e voz passiva sintética.
 
 - Autocorreção: antes de receber a explicação da questão anterior, reconheceu espontaneamente que “os documentos” está no plural. Preservar a primeira escolha E na contagem.
+
+## Diagnóstico · 25/12/2026
+
+- Concordância verbal: em questão autoral pendente desde 24/12, escolheu D com dúvida se os verbos deveriam estar no plural; gabarito A. Distinguir passiva sintética com sujeito plural de índice de indeterminação com verbo transitivo indireto e preposição. Consulta não informada; uma primeira tentativa, sem nota de domínio.
+
+- Concordância verbal: após explicação e com pista de transformação para passiva, acertou C em questão autoral sobre “arquivam-se os documentos” e “precisa-se de profissionais”; sem justificativa detalhada, consulta não informada.
+
+- Governança e planejamento de TI: escolheu A corretamente com incerteza em questão autoral de distinção entre governança, gestão e alinhamento institucional; sem justificativa detalhada, consulta não informada. Item apenas parcialmente praticado.
+
+- PETI/PDTI: declarou não conhecer as siglas e pediu explicação; após apresentação dos conceitos, respondeu B corretamente em questão autoral. Prática guiada, consulta não informada; item amplo inclui BSC, KGI e OKR ainda não percorridos, portanto parcial.
+
+- PETI/PDTI: acertou C em cenário autoral novo sobre ausência de PETI separado e necessidade de avaliar o alinhamento estratégico, após explicação específica da exceção; sem justificativa detalhada, consulta não informada.
+
+- BSC: após explicação das perspectivas, escolheu B em questão autoral sobre tempo de atendimento como processo interno e capacitação como aprendizado e crescimento. Resposta sem justificativa, consulta não informada; perspectiva de tempo de espera também pode ser relevante ao usuário conforme desenho. Item permanece parcial.
+
+- OKR: após explicação, escolheu C em questão autoral para resultado-chave mensurável com valor inicial, valor desejado e prazo; sem justificativa detalhada, consulta não informada. KGI apresentado, ainda sem questão específica; item amplo parcial.
+
+- COBIT 2019: acertou E em questão autoral de identificação do domínio EDM logo após explicação; pediu contexto sobre ISACA, origem e versões do COBIT. Consulta não informada. Princípios e maturidade ainda pendentes.
+
+- COBIT 2019: identificou corretamente EDM para avaliar/direcionar/monitorar pela alta direção e MEA para monitorar/avaliar processos pela gestão em questão autoral após apresentação dos domínios; consulta não informada. Princípios e maturidade ainda pendentes.
+
+- COBIT 2019: após apresentação dos princípios, escolheu B corretamente em questão autoral sobre revisar e adaptar sistema de governança ante mudança de contexto. Sem justificativa detalhada, consulta não informada; item parcial.
+
+- COBIT capacidade/maturidade: acertou B em questão autoral introdutória após explicação, sem justificativa detalhada; avaliou dificuldade como excessivamente baixa e pediu questões baseadas em provas reais. Consulta não informada.
+
+- COBIT 2019: em adaptação de FGV/TJ-RJ 2026 Q4313634, escolheu E sobre framework determinar estratégia específica; gabarito esperado D, estrutura de componentes para sistema de governança. Sem justificativa detalhada; consulta não informada. Revisar objetivos do framework e adaptação ao contexto.
+
+- COBIT 2019: acertou B em questão adaptada FCC SEFAZ-SP 2026 Q4377771; avaliou como fácil. Alternativas da adaptação foram simplificadas pelo assistente; sem justificativa detalhada, consulta não informada, não inferir desempenho em prova original.
+
+- COBIT 2019, qualidade da informação: em adaptação de VUNESP PREVCOM 2026 Q4703695, explicitou desconhecimento das categorias, eliminou alternativas e chutou B; correto A, conforme figura 6.4 do material COBIT 2019. Questão diagnóstica anterior ao ensino, consulta não informada. Evitar interpretar a escolha como domínio da área.
